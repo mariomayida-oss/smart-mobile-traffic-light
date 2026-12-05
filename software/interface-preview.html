@@ -1,0 +1,45 @@
+<!DOCTYPE html><html>
+<head><meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Traffic Light Control</title>
+<style>
+html { font-family: 'Helvetica Neue', Arial, sans-serif; text-align: center; background-color: #e9ecef; color: #333; }
+body { margin: 0; padding: 20px; }
+h1 { color: #0066b2; margin-bottom: 5px; font-size: 26px; }
+h2 { color: #555; font-size: 16px; margin-top: 0; }
+h3 { color: #444; margin-bottom: 20px; }
+.contenedor-principal { display: flex; flex-direction: row; justify-content: center; align-items: flex-start; gap: 40px; flex-wrap: wrap; margin-top: 30px; }
+.columna-semaforo { display: flex; flex-direction: column; align-items: center; gap: 20px; background: #222; padding: 30px 20px; border-radius: 20px; box-shadow: 0px 10px 20px rgba(0,0,0,0.3); width: 120px; }
+.columna-secuencias { display: flex; flex-direction: column; align-items: center; gap: 15px; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0px 5px 15px rgba(0,0,0,0.1); min-width: 220px; }
+.button { display: flex; justify-content: center; align-items: center; font-weight: bold; text-decoration: none; border-radius: 50px; transition: all 0.3s ease; cursor: pointer; border: 2px solid transparent; }
+.btn-luz { width: 80px; height: 80px; border-radius: 50%; font-size: 14px; color: transparent; }
+.btn-sec { padding: 15px 25px; font-size: 16px; width: 200px; color: white; border-radius: 10px; }
+.red-on { background-color: #ff3333; box-shadow: 0 0 25px #ff3333; border: 2px solid #fff; }
+.red-off { background-color: #551111; opacity: 0.6; }
+.yellow-on { background-color: #ffcc00; box-shadow: 0 0 25px #ffcc00; border: 2px solid #fff; }
+.yellow-off { background-color: #554400; opacity: 0.6; }
+.green-on { background-color: #33cc33; box-shadow: 0 0 25px #33cc33; border: 2px solid #fff; }
+.green-off { background-color: #114411; opacity: 0.6; }
+.sec-on { background-color: #dc3545; box-shadow: 0 5px 15px rgba(220,53,69,0.4); }
+.sec-off { background-color: #007bff; box-shadow: 0 5px 15px rgba(0,123,255,0.4); }
+</style>
+</head>
+<body>
+<h1>TRAFFIC LIGHT CONTROL</h1>
+<h2>ESP32 - AP MODE</h2>
+<div class="contenedor-principal">
+<div class="columna-semaforo">
+<a class="button btn-luz red-off" href="#" onclick="return false">RED</a>
+<a class="button btn-luz yellow-off" href="#" onclick="return false">YEL</a>
+<a class="button btn-luz green-off" href="#" onclick="return false">GRN</a>
+</div>
+<div class="columna-secuencias">
+<h3>TEST SEQUENCES</h3>
+<a class="button btn-sec sec-off" href="#" onclick="return false">START MEX SEQ</a>
+<a class="button btn-sec sec-off" href="#" onclick="return false">START USA SEQ</a>
+<a class="button btn-sec sec-off" href="#" onclick="return false">START DE SEQ</a>
+<a class="button btn-sec sec-off" href="#" onclick="return false">START AUT SEQ</a>
+<a class="button btn-sec sec-off" href="#" onclick="return false">START BLINK</a>
+</div>
+</div>
+</body>
+</html>
