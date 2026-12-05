@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Smart Mobile Traffic Light – ESP32 24 V control PCB" name="description"/><title>Smart Mobile Traffic Light | 24 V ESP32 PCB</title><link href="style.css" rel="stylesheet"/><script defer="" src="script.js"></script></head><body><header class="nav wrap"><a class="brand" href="#overview"><span class="lights"><i></i><i></i><i></i></span> SML<span class="muted"> / CONTROL PCB</span></a><nav aria-label="Navigation"><a href="#overview"><span class="" data-en="Product" data-es="Producto">Producto</span></a><a href="#architecture"><span class="" data-en="Architecture" data-es="Arquitectura">Arquitectura</span></a><a href="#hardware"><span class="" data-en="Hardware" data-es="Hardware">Hardware</span></a><a href="#power"><span class="" data-en="Power" data-es="Alimentación">Alimentación</span></a><a href="#interfaces"><span class="" data-en="Interfaces" data-es="Interfaces">Interfaces</span></a><a href="#enclosure"><span class="" data-en="Enclosure" data-es="Carcasa">Carcasa</span></a><a href="#firmware"><span class="" data-en="Firmware" data-es="Firmware">Firmware</span></a><a href="#software"><span class="" data-en="Software" data-es="Software">Software</span></a><a href="#validation"><span class="" data-en="Testing" data-es="Pruebas">Pruebas</span></a><a href="#manufacturing"><span data-en="Manufacturing" data-es="Manufactura">Manufactura</span></a><button aria-label="Change language" id="language" type="button">EN</button></nav></header><main><section class="hero wrap" id="overview"><div><p class="eyebrow" data-en="EMBEDDED SYSTEMS / MECHATRONICS" data-es="SISTEMAS EMBEBIDOS / MECATRÓNICA">SISTEMAS EMBEBIDOS / MECATRÓNICA</p><h1>Smart Mobile<br/>Traffic Light<span>.</span></h1><p class="lead" data-en="24 V ESP32 control board for three-channel optical signaling and traffic light recognition test benches." data-es="Tarjeta de control de 24 V con ESP32 para señalización óptica de tres canales y bancos de pruebas de reconocimiento de semáforos.">Tarjeta de control de 24 V con ESP32 para señalización óptica de tres canales y bancos de pruebas de reconocimiento de semáforos.</p><div class="actions"><a class="cta" href="#hardware"><span class="" data-en="Explore the PCB" data-es="Explorar la PCB">Explorar la PCB</span></a><a class="secondary" href="#software"><span class="" data-en="View demo" data-es="Ver demo">Ver demo</span></a></div><div class="tags"><span>24 VDC</span><span>ESP32</span><span>Altium Designer</span><span>Wi-Fi</span></div></div><div class="gallery"><figure class="media"><div class="media-slot"><img alt="Render principal de la PCB" loading="lazy" src="assets/pcb/pcb-3d-top.png"/></div><figcaption><strong class="" data-en="Main PCB render" data-es="Render principal de la PCB">Render principal de la PCB</strong><span class="" data-en="Assembled board, top view." data-es="Vista superior de la tarjeta ensamblada.">Vista superior de la tarjeta ensamblada.</span></figcaption></figure></div></section><section class="metrics wrap"><div><strong>24 V</strong><span class="" data-en="Nominal input" data-es="Entrada nominal">Entrada nominal</span></div><div><strong>5 V</strong><span class="" data-en="Onboard regulation" data-es="Regulación integrada">Regulación integrada</span></div><div><strong>03</strong><span class="" data-en="Output channels" data-es="Canales de salida">Canales de salida</span></div><div><strong>02</strong><span class="" data-en="Copper layers" data-es="Capas de cobre">Capas de cobre</span></div></section><section class="section wrap" id="architecture"><div class="section-head"><span class="eyebrow">01 / ARCHITECTURE</span><h2 class="" data-en="Top Level | System architecture" data-es="Top Level | Arquitectura del sistema">Top Level | Arquitectura del sistema</h2></div><p class="" data-en="A single nominal 24 V supply integrates embedded logic and external loads. The ESP32 processes commands and controls the output stages." data-es="Una sola alimentación nominal de 24 V permite integrar la lógica embebida y las cargas externas. El ESP32 procesa los comandos y controla las etapas de salida.">Una sola alimentación nominal de 24 V permite integrar la lógica embebida y las cargas externas. El ESP32 procesa los comandos y controla las etapas de salida.</p><figure class="diagram"><img alt="Functional system diagram; not a pin-level wiring schematic." loading="lazy" src="assets/diagrams/top-level.svg"/><figcaption><span class="" data-en="Functional system diagram; not a pin-level wiring schematic." data-es="Diagrama funcional del sistema; no representa conexiones pin a pin.">Diagrama funcional del sistema; no representa conexiones pin a pin.</span></figcaption></figure><div class="cards"><article><h3 class="" data-en="Integrated power" data-es="Alimentación integrada">Alimentación integrada</h3><p class="" data-en="Onboard DC-DC conversion to 5 V." data-es="Conversión DC-DC a 5 V dentro de la tarjeta.">Conversión DC-DC a 5 V dentro de la tarjeta.</p></article><article><h3 class="" data-en="Flexible control" data-es="Control flexible">Control flexible</h3><p class="" data-en="Three signaling channels through reprogrammable logic." data-es="Tres canales de señalización mediante lógica reprogramable.">Tres canales de señalización mediante lógica reprogramable.</p></article><article><h3 class="" data-en="Mechanical integration" data-es="Integración mecánica">Integración mecánica</h3><p class="" data-en="Designed for integration into a dedicated enclosure." data-es="Diseñada para alojarse en una carcasa dedicada.">Diseñada para alojarse en una carcasa dedicada.</p></article></div></section><section class="section wrap" id="hardware"><div class="section-head"><span class="eyebrow">02 / HARDWARE</span><h2 class="" data-en="Hardware | PCB and specifications" data-es="Hardware | PCB y especificaciones">Hardware | PCB y especificaciones</h2></div><div class="table-scroll"><table><thead><tr><th class="" data-en="Parameter" data-es="Parámetro">Parámetro</th><th class="" data-en="Design specification" data-es="Especificación de diseño">Especificación de diseño</th></tr></thead><tbody><tr><td class="" data-en="Microcontroller" data-es="Microcontrolador">Microcontrolador</td><td class="" data-en="ESP32 development board with USB; exact variant to confirm" data-es="ESP32, placa de desarrollo con USB; variante exacta por confirmar">ESP32, placa de desarrollo con USB; variante exacta por confirmar</td></tr><tr><td class="" data-en="Input" data-es="Entrada">Entrada</td><td class="" data-en="24 VDC nominal" data-es="24 VDC nominal">24 VDC nominal</td></tr><tr><td class="" data-en="Regulator" data-es="Regulador">Regulador</td><td class="" data-en="LM2596S-5.0 / nominal 5 V" data-es="LM2596S-5.0 / 5 V nominal">LM2596S-5.0 / 5 V nominal</td></tr><tr><td class="" data-en="Inductor" data-es="Inductor">Inductor</td><td class="" data-en="33 µH THT; 7447471330 per prior review" data-es="33 µH THT; 7447471330 según revisión previa">33 µH THT; 7447471330 según revisión previa</td></tr><tr><td class="" data-en="Input capacitor" data-es="Capacitor de entrada">Capacitor de entrada</td><td class="" data-en="50 V (replacement purchased); final capacitance to verify" data-es="50 V (cambio previsto/adquirido); capacitancia final por verificar">50 V (cambio previsto/adquirido); capacitancia final por verificar</td></tr><tr><td class="" data-en="Outputs" data-es="Salidas">Salidas</td><td class="" data-en="3 channels for 24 V LED tower" data-es="3 canales para torreta LED de 24 V">3 canales para torreta LED de 24 V</td></tr><tr><td class="" data-en="PCB" data-es="PCB">PCB</td><td class="" data-en="2 layers; Altium Designer" data-es="2 capas; Altium Designer">2 capas; Altium Designer</td></tr><tr><td class="" data-en="Dimensions" data-es="Dimensiones">Dimensiones</td><td class="" data-en="110 × 60 mm (confirmed from PCB1.GKO Gerber)" data-es="110 × 60 mm (confirmado mediante Gerber PCB1.GKO)">110 × 60 mm (confirmado mediante Gerber PCB1.GKO)</td></tr><tr><td class="" data-en="Maximum current" data-es="Corriente máxima">Corriente máxima</td><td class="" data-en="Not characterized; depends on connectors, contacts, traces and load" data-es="No caracterizada; depende de conectores, contactos, pistas y carga">No caracterizada; depende de conectores, contactos, pistas y carga</td></tr><tr><td data-en="Relays" data-es="Relevadores">Relevadores</td><td data-en="3 × Songle SRD-05VDC-SL-C (5 V coil)" data-es="3 × Songle SRD-05VDC-SL-C (bobina de 5 V)">3 × Songle SRD-05VDC-SL-C (bobina de 5 V)</td></tr><tr><td data-en="Control stage" data-es="Etapa de control">Etapa de control</td><td data-en="Q1–Q3 optocouplers, Q4–Q6 transistors and D1–D3 diodes" data-es="Optoacopladores Q1–Q3, transistores Q4–Q6 y diodos D1–D3">Optoacopladores Q1–Q3, transistores Q4–Q6 y diodos D1–D3</td></tr></tbody></table></div><div class="gallery"><figure class="media"><div class="media-slot"><img alt="Render inferior" loading="lazy" src="assets/pcb/pcb-3d-bottom.png"/></div><figcaption><strong class="" data-en="Bottom render" data-es="Render inferior">Render inferior</strong><span class="" data-en="3D bottom view of terminals and pads." data-es="Vista 3D inferior de terminales y pads.">Vista 3D inferior de terminales y pads.</span></figcaption></figure><figure class="media wide-media"><div class="media-slot"><img alt="PCB identificada" loading="lazy" src="assets/pcb/pcb-annotated.png"/></div><figcaption><strong class="" data-en="Annotated PCB" data-es="PCB identificada">PCB identificada</strong><span class="" data-en="Original render with component and block identification." data-es="Render original con identificación de componentes y bloques.">Render original con identificación de componentes y bloques.</span></figcaption></figure></div><p class="" data-en="Additional documentation: see the hardware repository folder for approved schematic, BOM and Gerbers." data-es="Documentación adicional: consulta la carpeta hardware del repositorio para anexar esquemático, BOM y Gerbers autorizados.">Documentación adicional: consulta la carpeta hardware del repositorio para anexar esquemático, BOM y Gerbers autorizados.</p></section><section class="section wrap" id="power"><div class="section-head"><span class="eyebrow">03 / POWER</span><h2 class="" data-en="Power distribution" data-es="Diagrama de alimentación">Diagrama de alimentación</h2></div><figure class="diagram"><img alt="Nominal 24 V and 5 V distribution. 3.3 V regulation depends on the ESP32 module." loading="lazy" src="assets/diagrams/power.svg"/><figcaption><span class="" data-en="Nominal 24 V and 5 V distribution. 3.3 V regulation depends on the ESP32 module." data-es="Distribución de 24 V y 5 V nominales. La regulación a 3.3 V depende del módulo ESP32.">Distribución de 24 V y 5 V nominales. La regulación a 3.3 V depende del módulo ESP32.</span></figcaption></figure><div class="cards"><article><h3 class="" data-en="24 VDC" data-es="24 VDC">24 VDC</h3><p class="" data-en="Tower supply branch." data-es="Rama de alimentación de la torreta.">Rama de alimentación de la torreta.</p></article><article><h3 class="" data-en="5 VDC" data-es="5 VDC">5 VDC</h3><p class="" data-en="Rail for relay coils and compatible ESP32 module input." data-es="Riel para bobinas de relevadores y entrada compatible del módulo ESP32.">Riel para bobinas de relevadores y entrada compatible del módulo ESP32.</p></article><article><h3 class="" data-en="Protection and margin" data-es="Protección y margen">Protección y margen</h3><p class="" data-en="Check diode, transients, inductor current and heating before powering." data-es="Verificar diodo, transitorios, corriente del inductor y calentamiento antes de energizar.">Verificar diodo, transitorios, corriente del inductor y calentamiento antes de energizar.</p></article></div></section><section class="section wrap" id="interfaces"><div class="section-head"><span class="eyebrow">04 / INTERFACES</span><h2 class="" data-en="Connections, peripherals and coupling" data-es="Conexiones, periféricos y acoples">Conexiones, periféricos y acoples</h2></div><figure class="diagram"><img alt="Conceptual connection for a common-negative tower. Confirm polarity, terminals and colors with manufacturer." loading="lazy" src="assets/diagrams/connections.svg"/><figcaption><span class="" data-en="Conceptual connection for a common-negative tower. Confirm polarity, terminals and colors with manufacturer." data-es="Conexión conceptual para torreta de negativo común. Confirmar polaridad, terminales y colores con el fabricante.">Conexión conceptual para torreta de negativo común. Confirmar polaridad, terminales y colores con el fabricante.</span></figcaption></figure><figure class="diagram"><img alt="Single-channel logic-to-power coupling. Does not imply certified galvanic isolation." loading="lazy" src="assets/diagrams/coupling.svg"/><figcaption><span class="" data-en="Single-channel logic-to-power coupling. Does not imply certified galvanic isolation." data-es="Acople lógico-potencia de un canal. No implica aislamiento galvánico certificado.">Acople lógico-potencia de un canal. No implica aislamiento galvánico certificado.</span></figcaption></figure><div class="table-scroll"><table><thead><tr><th class="" data-en="Interface" data-es="Interfaz">Interfaz</th><th class="" data-en="Signals / purpose" data-es="Señales / función">Señales / función</th><th class="" data-en="Connector / status" data-es="Conector / estado">Conector / estado</th></tr></thead><tbody><tr><td class="" data-en="Power" data-es="Alimentación">Alimentación</td><td class="" data-en="+24 V, GND" data-es="+24 V, GND">+24 V, GND</td><td class="" data-en="J1: JST-VH per schematic; verify assembly and polarity" data-es="J1: JST-VH según esquemático; verificar montaje y polaridad">J1: JST-VH según esquemático; verificar montaje y polaridad</td></tr><tr><td class="" data-en="Tower" data-es="Torreta">Torreta</td><td class="" data-en="Red, amber, green and return" data-es="Rojo, ámbar, verde y retorno">Rojo, ámbar, verde y retorno</td><td class="" data-en="Final pinout and format to confirm" data-es="Pinout y formato definitivos por confirmar">Pinout y formato definitivos por confirmar</td></tr><tr><td class="" data-en="ESP32" data-es="ESP32">ESP32</td><td class="" data-en="3.3 V GPIO, compatible power and GND" data-es="GPIO 3.3 V, alimentación compatible y GND">GPIO 3.3 V, alimentación compatible y GND</td><td class="" data-en="Headers per module" data-es="Headers según módulo">Headers según módulo</td></tr><tr><td class="" data-en="Programming" data-es="Programación">Programación</td><td class="" data-en="USB/UART per module" data-es="USB/UART según módulo">USB/UART según módulo</td><td class="" data-en="Verify physical interface" data-es="Verificar interfaz física">Verificar interfaz física</td></tr><tr><td class="" data-en="Wi-Fi" data-es="Wi-Fi">Wi-Fi</td><td class="" data-en="Local wireless control" data-es="Control local inalámbrico">Control local inalámbrico</td><td class="" data-en="Integrated ESP32 peripheral" data-es="Periférico integrado ESP32">Periférico integrado ESP32</td></tr></tbody></table></div><div class="cards"><article><h3 class="" data-en="Peripherals" data-es="Periféricos">Periféricos</h3><p class="" data-en="External LED tower, relays, drivers and Wi-Fi connectivity." data-es="Torreta LED externa, relevadores, drivers y conectividad Wi-Fi.">Torreta LED externa, relevadores, drivers y conectividad Wi-Fi.</p></article><article><h3 class="" data-en="JST-XH" data-es="JST-XH">JST-XH</h3><p class="" data-en="Nominal 2.50 mm pitch; family rating 3 A/250 V under manufacturer conditions, not the whole PCB." data-es="Paso nominal 2.50 mm; 3 A/250 V de la familia bajo condiciones del fabricante, no de la PCB completa.">Paso nominal 2.50 mm; 3 A/250 V de la familia bajo condiciones del fabricante, no de la PCB completa.</p></article><article><h3 class="" data-en="Coupling" data-es="Acoples">Acoples</h3><p class="" data-en="GPIO to driver; 5 V coil to 24 V contact. Verify coil protection and grounds." data-es="GPIO a etapa de manejo; bobina de 5 V a contacto de 24 V. Verificar protección de bobina y tierras.">GPIO a etapa de manejo; bobina de 5 V a contacto de 24 V. Verificar protección de bobina y tierras.</p></article></div></section><section class="section wrap" id="enclosure"><div class="section-head"><span class="eyebrow">05 / ENCLOSURE</span><h2 class="" data-en="Enclosure | Mechanical design" data-es="Carcasa | Diseño mecánico">Carcasa | Diseño mecánico</h2></div><p class="" data-en="SolidWorks-designed, 3D-printed housing with lid, ventilation slots and connection openings. The assembled prototype shows PCB integration in the enclosure." data-es="Carcasa diseñada en SolidWorks e impresa en 3D, con tapa, ranuras de ventilación y aberturas para conexiones. El ensamble físico confirma la integración de la PCB en el gabinete.">Carcasa diseñada en SolidWorks e impresa en 3D, con tapa, ranuras de ventilación y aberturas para conexiones. El ensamble físico confirma la integración de la PCB en el gabinete.</p><div class="gallery"><figure class="media"><div class="media-slot"><img alt="Vista isométrica" loading="lazy" src="assets/enclosure/enclosure-iso.png"/></div><figcaption><strong class="" data-en="Isometric view" data-es="Vista isométrica">Vista isométrica</strong><span class="" data-en="Complete enclosure." data-es="Carcasa completa.">Carcasa completa.</span></figcaption></figure><figure class="media"><div class="media-slot"><img alt="Interior / montaje" loading="lazy" src="assets/enclosure/enclosure-open.png"/></div><figcaption><strong class="" data-en="Interior / mounting" data-es="Interior / montaje">Interior / montaje</strong><span class="" data-en="Actual photograph of PCB integrated into the enclosure." data-es="Fotografía real de la PCB integrada en la carcasa.">Fotografía real de la PCB integrada en la carcasa.</span></figcaption></figure><figure class="media wide-media"><div class="media-slot"><img alt="Plano dimensional" loading="lazy" src="assets/enclosure/enclosure-dimensions.png"/></div><figcaption><strong class="" data-en="Dimensioned drawing" data-es="Plano dimensional">Plano dimensional</strong><span class="" data-en="Original SolidWorks drawing views and dimensions, without border or title block." data-es="Vistas y cotas originales del plano de SolidWorks; sin marco ni cajetín.">Vistas y cotas originales del plano de SolidWorks; sin marco ni cajetín.</span></figcaption></figure></div><div class="table-scroll"><table><thead><tr><th class="" data-en="Feature" data-es="Característica">Característica</th><th class="" data-en="Information" data-es="Información">Información</th></tr></thead><tbody><tr><td class="" data-en="External dimensions" data-es="Dimensiones exteriores">Dimensiones exteriores</td><td class="" data-en="123 × 73 × 46 mm (CAD drawing)" data-es="123 × 73 × 46 mm (croquis CAD)">123 × 73 × 46 mm (croquis CAD)</td></tr><tr><td class="" data-en="Material and fabrication" data-es="Material y fabricación">Material y fabricación</td><td class="" data-en="3D printing; polymer not specified" data-es="Impresión 3D; polímero no especificado">Impresión 3D; polímero no especificado</td></tr><tr><td class="" data-en="Mounting and access" data-es="Fijaciones y accesos">Fijaciones y accesos</td><td class="" data-en="Connector cutouts, ventilation slots and lid; fastening to verify" data-es="Aberturas para conectores, ranuras de ventilación y tapa; fijación por verificar">Aberturas para conectores, ranuras de ventilación y tapa; fijación por verificar</td></tr><tr><td class="" data-en="Environmental protection" data-es="Protección ambiental">Protección ambiental</td><td class="" data-en="No IP rating claimed" data-es="Sin grado IP declarado">Sin grado IP declarado</td></tr></tbody></table></div></section><section class="section wrap" id="firmware"><div class="section-head"><span class="eyebrow">06 / FIRMWARE</span><h2 class="" data-en="Firmware (FW) | ESP32" data-es="Firmware (FW) | ESP32">Firmware (FW) | ESP32</h2></div><p class="" data-en="Original ESP32 C++ source: local HTTP server and non-blocking millis() state machine. Includes five test sequences and manual control." data-es="Código original en C++ para ESP32: servidor HTTP local y máquina de estados no bloqueante con millis(). Incluye cinco secuencias de prueba y control manual.">Código original en C++ para ESP32: servidor HTTP local y máquina de estados no bloqueante con millis(). Incluye cinco secuencias de prueba y control manual.</p><div class="cards"><article><h3 class="" data-en="State logic" data-es="Lógica de estados">Lógica de estados</h3><p class="" data-en="Mexico, USA, Germany, Austria and blinking, with timings defined in source." data-es="México, EE. UU., Alemania, Austria e intermitente, con tiempos definidos en el código.">México, EE. UU., Alemania, Austria e intermitente, con tiempos definidos en el código.</p></article><article><h3 class="" data-en="Communication" data-es="Comunicación">Comunicación</h3><p class="" data-en="Wi-Fi SoftAP, HTTP port 80, IP 192.168.4.1; WiFi.h and WebServer.h libraries." data-es="Wi-Fi SoftAP, HTTP puerto 80, IP 192.168.4.1; librerías WiFi.h y WebServer.h.">Wi-Fi SoftAP, HTTP puerto 80, IP 192.168.4.1; librerías WiFi.h y WebServer.h.</p></article><article><h3 class="" data-en="Actuation" data-es="Actuación">Actuación</h3><p class="" data-en="Red GPIO 23, amber GPIO 22 and green GPIO 19; HIGH enables the logic output and LOW disables it." data-es="Rojo GPIO 23, amarillo GPIO 22 y verde GPIO 19; HIGH activa la salida lógica y LOW la desactiva.">Rojo GPIO 23, amarillo GPIO 22 y verde GPIO 19; HIGH activa la salida lógica y LOW la desactiva.</p></article></div><div class="table-scroll"><table><thead><tr><th data-en="Mode" data-es="Modo">Modo</th><th data-en="Programmed sequence (s)" data-es="Secuencia programada (s)">Secuencia programada (s)</th><th data-en="Nominal cycle" data-es="Ciclo nominal">Ciclo nominal</th></tr></thead><tbody><tr><td>MEX</td><td data-en="Green 10; off 1; 3 green flashes (0.5/0.5); amber 4; off 1; red 10; off 1" data-es="Verde 10; apagado 1; 3 destellos verdes (0.5/0.5); amarillo 4; apagado 1; rojo 10; apagado 1">Verde 10; apagado 1; 3 destellos verdes (0.5/0.5); amarillo 4; apagado 1; rojo 10; apagado 1</td><td>30 s</td></tr><tr><td>USA</td><td data-en="Green 10; off 1; amber 4; off 1; red 10; off 1" data-es="Verde 10; apagado 1; amarillo 4; apagado 1; rojo 10; apagado 1">Verde 10; apagado 1; amarillo 4; apagado 1; rojo 10; apagado 1</td><td>27 s</td></tr><tr><td>DE</td><td data-en="Green 10; off 1; amber 4; off 1; red 4; red+amber 6; off 1" data-es="Verde 10; apagado 1; amarillo 4; apagado 1; rojo 4; rojo+amarillo 6; apagado 1">Verde 10; apagado 1; amarillo 4; apagado 1; rojo 4; rojo+amarillo 6; apagado 1</td><td>27 s</td></tr><tr><td>AUT</td><td data-en="Green 10; off 1; 3 green flashes (0.5/0.5); amber 4; off 1; red 10; red+amber 6; off 1" data-es="Verde 10; apagado 1; 3 destellos verdes (0.5/0.5); amarillo 4; apagado 1; rojo 10; rojo+amarillo 6; apagado 1">Verde 10; apagado 1; 3 destellos verdes (0.5/0.5); amarillo 4; apagado 1; rojo 10; rojo+amarillo 6; apagado 1</td><td>36 s</td></tr><tr><td>BLINK</td><td data-en="Amber 1; off 1" data-es="Amarillo 1; apagado 1">Amarillo 1; apagado 1</td><td>2 s</td></tr></tbody></table></div><p data-en="Nominal source timings, not measurements or regulatory compliance. Manual mode allows concurrent channels. Visiting / resets states; no explicit Wi-Fi loss safety timeout." data-es="Tiempos nominales del código, no mediciones ni conformidad normativa. El modo manual admite varios canales simultáneos. Acceder a / reinicia los estados; no hay temporizador de seguridad explícito ante pérdida de Wi-Fi.">Tiempos nominales del código, no mediciones ni conformidad normativa. El modo manual admite varios canales simultáneos. Acceder a / reinicia los estados; no hay temporizador de seguridad explícito ante pérdida de Wi-Fi.</p><div class="codepanel"><div class="codehead"><strong>firmware/traffic_light/traffic_light.ino</strong><a download="" href="firmware/traffic_light/traffic_light.ino" id="download-fw">Download</a></div><pre id="fw-code">#include &lt;WiFi.h&gt;
+#include &lt;WebServer.h&gt;
+
+// --- CONFIGURACIÓN DE PINES ---
+// IMPORTANTE: El amarillo se movió al 4 para evitar problemas físicos del pin 22
+#define RED 23
+#define YELLOW 22
+#define GREEN 19
+
+// Credenciales WiFi (Access Point)
+const char ssid[] = "ESP32";
+const char pass[] = "12345"; 
+
+WebServer server(80);
+
+// --- VARIABLES DE ESTADO (INTERRUPTORES) ---
+bool REDLEDStatus = LOW;
+bool YELLOWStatus = LOW;
+bool GREENStatus = LOW;
+bool MEXStatus = LOW;
+bool USAStatus = LOW;
+bool DEStatus = LOW;
+bool AUTStatus = LOW;
+bool BLINKStatus = LOW;
+
+// --- VARIABLES PARA EL TIEMPO (MILLIS) ---
+unsigned long previousMillis = 0; // Guarda la última vez que cambió algo
+int currentStep = 0;              // Guarda en qué paso de la secuencia vamos
+
+// --- DECLARACIÓN DE FUNCIONES (Para que Arduino no se confunda) ---
+void runMEXSequence();
+void runUSASequence();
+void runDESequence();
+void runAUTSequence();
+void runBLINKSequence();
+void nextStep(unsigned long current);
+void resetSequences();
+void apagarTodoFisico();
+String getHTML();
+
+void setup() {
+  Serial.begin(115200);
+  
+  // Configurar Pines como Salida
+  pinMode(RED, OUTPUT);
+  pinMode(YELLOW, OUTPUT);
+  pinMode(GREEN, OUTPUT);
+
+  // Asegurar que todo empiece apagado
+  apagarTodoFisico();
+
+  // Configuración de Red
+  // Configuración de Red
+  WiFi.disconnect(true, true);
+  delay(1000);
+
+  WiFi.mode(WIFI_AP); // 1. Definir explícitamente el modo Access Point
+
+  IPAddress local_IP(192, 168, 4, 1);  
+  IPAddress gateway(192, 168, 4, 1);   
+  IPAddress subnet(255, 255, 255, 0);  
+
+  // 2. Configurar la IP ANTES de encender el WiFi
+  WiFi.softAPConfig(local_IP, gateway, subnet);
+  
+  // 3. Usar una contraseña de al menos 8 caracteres (ej. "12345678")
+  WiFi.softAP("ESP32", "12345678"); 
+  delay(100);
+
+  // Rutas del Servidor Web
+  server.on("/", handle_OnConnect);
+  server.on("/redledon", handle_redledON);
+  server.on("/redledoff", handle_redledOFF);
+  server.on("/yellowledon", handle_yellowledON);
+  server.on("/yellowledoff", handle_yellowledOFF);
+  server.on("/greenledon", handle_greenledON);
+  server.on("/greenledoff", handle_greenledOFF);
+  server.on("/mexsequenceon", handle_mexsequenceON);
+  server.on("/mexsequenceoff", handle_mexsequenceOFF);
+  server.on("/usasequenceon", handle_usasequenceON);
+  server.on("/usasequenceoff", handle_usasequenceOFF);
+  server.on("/desequenceon", handle_desequenceON);
+  server.on("/desequenceoff", handle_desequenceOFF);
+  server.on("/autsequenceon", handle_autsequenceON);
+  server.on("/autsequenceoff", handle_autsequenceOFF);
+  server.on("/blinksequenceon", handle_blinksequenceON);
+  server.on("/blinksequenceoff", handle_blinksequenceOFF);
+  server.onNotFound(handle_NotFound);
+  
+  server.begin();
+  Serial.println("HTTP Server Started");
+}
+
+void loop() {
+  // 1. Escuchar al cliente SIEMPRE (para que los botones respondan rápido)
+  server.handleClient();
+
+  // 2. Máquina de Estados: ¿Qué secuencia debo ejecutar?
+  if (MEXStatus) {
+    runMEXSequence();
+  } 
+  else if (USAStatus) {
+    runUSASequence();
+  }
+  else if (DEStatus){
+    runDESequence();
+  }
+  else if (AUTStatus){
+    runAUTSequence();
+  }
+  else if (BLINKStatus){
+    runBLINKSequence();
+  }
+  
+  else {
+    // Si no hay secuencias automáticas, obedecer a los botones manuales
+    digitalWrite(RED, REDLEDStatus ? HIGH : LOW);
+    digitalWrite(YELLOW, YELLOWStatus ? HIGH : LOW);
+    digitalWrite(GREEN, GREENStatus ? HIGH : LOW);
+  }
+}
+
+// ======================================================
+// LÓGICA DE SECUENCIA MÉXICO (SIN DELAY - NO BLOQUEANTE)
+// ======================================================
+void runMEXSequence() {
+  unsigned long currentMillis = millis();
+
+  switch (currentStep) {
+    case 0: // Verde ON
+      digitalWrite(GREEN, HIGH); digitalWrite(YELLOW, LOW); digitalWrite(RED, LOW);
+      if (currentMillis - previousMillis &gt;= 10000) nextStep(currentMillis);
+      break;
+      
+    case 1: // Verde OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    // --- PARPADEO VERDE (3 veces) ---
+    case 2: // Blink 1 ON
+      digitalWrite(GREEN, HIGH);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 3: // Blink 1 OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 4: // Blink 2 ON
+      digitalWrite(GREEN, HIGH);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 5: // Blink 2 OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 6: // Blink 3 ON
+      digitalWrite(GREEN, HIGH);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 7: // Blink 3 OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+      
+    // --- AMARILLO ---
+    case 8: // Amarillo ON
+      digitalWrite(YELLOW, HIGH);
+      if (currentMillis - previousMillis &gt;= 4000) nextStep(currentMillis);
+      break;
+    case 9: // Amarillo OFF
+      digitalWrite(YELLOW, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    // --- ROJO ---
+    case 10: // Rojo ON
+      digitalWrite(RED, HIGH);
+      if (currentMillis - previousMillis &gt;= 10000) nextStep(currentMillis);
+      break;
+    case 11: // Rojo OFF
+      digitalWrite(RED, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 12: // Reiniciar ciclo
+      currentStep = 0;
+      previousMillis = currentMillis;
+      break;
+  }
+}
+
+// ======================================================
+// LÓGICA DE SECUENCIA USA (SIN DELAY - NO BLOQUEANTE)
+// ======================================================
+void runUSASequence() {
+  unsigned long currentMillis = millis();
+
+  switch (currentStep) {
+    case 0: // Verde ON
+      digitalWrite(GREEN, HIGH); digitalWrite(YELLOW, LOW); digitalWrite(RED, LOW);
+      if (currentMillis - previousMillis &gt;= 10000) nextStep(currentMillis);
+      break;
+
+    case 1: // Verde OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 2: // Amarillo ON (4 Segundos)
+      digitalWrite(YELLOW, HIGH);
+      if (currentMillis - previousMillis &gt;= 4000) nextStep(currentMillis);
+      break;
+
+    case 3: // Amarillo OFF
+      digitalWrite(YELLOW, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 4: // Rojo ON
+      digitalWrite(RED, HIGH);
+      if (currentMillis - previousMillis &gt;= 10000) nextStep(currentMillis);
+      break;
+
+    case 5: // Rojo OFF
+      digitalWrite(RED, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 6: // Reiniciar ciclo
+      currentStep = 0;
+      previousMillis = currentMillis;
+      break;
+  }
+}
+
+// ======================================================
+// LÓGICA DE SECUENCIA DE (SIN DELAY - NO BLOQUEANTE)
+// ======================================================
+void runDESequence() {
+  unsigned long currentMillis = millis();
+
+  switch (currentStep) {
+    case 0: // Verde ON
+      digitalWrite(GREEN, HIGH); digitalWrite(YELLOW, LOW); digitalWrite(RED, LOW);
+      if (currentMillis - previousMillis &gt;= 10000) nextStep(currentMillis);
+      break;
+
+    case 1: // Verde OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 2: // Amarillo ON (4 Segundos)
+      digitalWrite(YELLOW, HIGH);
+      if (currentMillis - previousMillis &gt;= 4000) nextStep(currentMillis);
+      break;
+
+    case 3: // Amarillo OFF
+      digitalWrite(YELLOW, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 4: // Rojo ON 
+      digitalWrite(RED, HIGH);
+      if (currentMillis - previousMillis &gt;= 4000) nextStep(currentMillis);
+      break;
+    
+    case 5:
+      digitalWrite(YELLOW, HIGH);
+      if (currentMillis - previousMillis &gt;= 6000) nextStep(currentMillis);
+      break;
+
+    case 6: //Rojo OFF
+      digitalWrite(RED, LOW); digitalWrite(YELLOW, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+    
+    case 7: // Reiniciar ciclo
+      currentStep = 0;
+      previousMillis = currentMillis;
+      break;
+  }
+}
+
+// ======================================================
+// LÓGICA DE SECUENCIA AUT (SIN DELAY - NO BLOQUEANTE)
+// ======================================================
+void runAUTSequence() {
+  unsigned long currentMillis = millis();
+
+  switch (currentStep) {
+    case 0: // Verde ON
+      digitalWrite(GREEN, HIGH); digitalWrite(YELLOW, LOW); digitalWrite(RED, LOW);
+      if (currentMillis - previousMillis &gt;= 10000) nextStep(currentMillis);
+      break;
+
+    case 1: // Verde OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+    // --- PARPADEO VERDE (3 veces) ---
+    case 2: // Blink 1 ON
+      digitalWrite(GREEN, HIGH);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 3: // Blink 1 OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 4: // Blink 2 ON
+      digitalWrite(GREEN, HIGH);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 5: // Blink 2 OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 6: // Blink 3 ON
+      digitalWrite(GREEN, HIGH);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;
+    case 7: // Blink 3 OFF
+      digitalWrite(GREEN, LOW);
+      if (currentMillis - previousMillis &gt;= 500) nextStep(currentMillis);
+      break;  
+
+    case 8: // Amarillo ON (4 Segundos)
+      digitalWrite(YELLOW, HIGH);
+      if (currentMillis - previousMillis &gt;= 4000) nextStep(currentMillis);
+      break;
+
+    case 9: // Amarillo OFF
+      digitalWrite(YELLOW, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 10: // Rojo ON 
+      digitalWrite(RED, HIGH);
+      if (currentMillis - previousMillis &gt;= 10000) nextStep(currentMillis);
+      break;
+    
+    case 11: //Amarillo ON
+      digitalWrite(YELLOW, HIGH);
+      if (currentMillis - previousMillis &gt;= 6000) nextStep(currentMillis);
+      break;
+
+    case 12: //Rojo &amp; Amarillo OFF
+      digitalWrite(RED, LOW); digitalWrite(YELLOW, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+    
+    case 13: // Reiniciar ciclo
+      currentStep = 0;
+      previousMillis = currentMillis;
+      break;
+  }
+}
+
+// ======================================================
+// LÓGICA DE SECUENCIA BLINK
+// ======================================================
+void runBLINKSequence() {
+  unsigned long currentMillis = millis();
+
+  switch (currentStep) {
+    case 0: // Amarillo ON
+      digitalWrite(YELLOW, HIGH);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 1: // Amarillo OFF
+      digitalWrite(YELLOW, LOW);
+      if (currentMillis - previousMillis &gt;= 1000) nextStep(currentMillis);
+      break;
+
+    case 2: // Reiniciar ciclo
+      currentStep = 0;
+      previousMillis = currentMillis;
+      break;
+  }
+}
+
+
+// --- FUNCIONES AUXILIARES ---
+void nextStep(unsigned long current) {
+  currentStep++;
+  previousMillis = current;
+}
+
+void resetSequences() {
+  currentStep = 0;
+  previousMillis = millis();
+  apagarTodoFisico();
+}
+
+void apagarTodoFisico() {
+  digitalWrite(RED, LOW);
+  digitalWrite(YELLOW, LOW);
+  digitalWrite(GREEN, LOW);
+}
+
+// ======================================================
+// HTML (TU CÓDIGO ORIGINAL COMPLETO)
+// ======================================================
+// ======================================================
+// HTML (INTERFAZ WEB CON DISEÑO FLEXBOX)
+// ======================================================
+String getHTML() {
+  String htmlcode = "&lt;!DOCTYPE html&gt;&lt;html&gt;\n";
+  htmlcode += "&lt;head&gt;&lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\"&gt;\n";
+  htmlcode += "&lt;title&gt;BMW Traffic Light Control&lt;/title&gt;\n";
+  
+  // --- ESTILOS CSS MAESTROS ---
+  htmlcode += "&lt;style&gt;\n";
+  htmlcode += "html { font-family: 'Helvetica Neue', Arial, sans-serif; text-align: center; background-color: #e9ecef; color: #333; }\n";
+  htmlcode += "body { margin: 0; padding: 20px; }\n";
+  htmlcode += "h1 { color: #0066b2; margin-bottom: 5px; font-size: 26px; }\n"; // Azul tipo corporativo
+  htmlcode += "h2 { color: #555; font-size: 16px; margin-top: 0; }\n";
+  htmlcode += "h3 { color: #444; margin-bottom: 20px; }\n";
+  
+  // Sistema de Cajas (Flexbox) para acomodar todo
+  htmlcode += ".contenedor-principal { display: flex; flex-direction: row; justify-content: center; align-items: flex-start; gap: 40px; flex-wrap: wrap; margin-top: 30px; }\n";
+  
+  // Caja oscura que simula el semáforo físico
+  htmlcode += ".columna-semaforo { display: flex; flex-direction: column; align-items: center; gap: 20px; background: #222; padding: 30px 20px; border-radius: 20px; box-shadow: 0px 10px 20px rgba(0,0,0,0.3); width: 120px; }\n";
+  
+  // Caja para los controles de secuencia
+  htmlcode += ".columna-secuencias { display: flex; flex-direction: column; align-items: center; gap: 15px; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0px 5px 15px rgba(0,0,0,0.1); min-width: 220px; }\n";
+
+  // Estilo base de los botones
+  htmlcode += ".button { display: flex; justify-content: center; align-items: center; font-weight: bold; text-decoration: none; border-radius: 50px; transition: all 0.3s ease; cursor: pointer; border: 2px solid transparent; }\n";
+  
+  // Botones redondos para el semáforo manual
+  htmlcode += ".btn-luz { width: 80px; height: 80px; border-radius: 50%; font-size: 14px; color: transparent; }\n"; 
+  
+  // Botones rectangulares para las secuencias
+  htmlcode += ".btn-sec { padding: 15px 25px; font-size: 16px; width: 200px; color: white; border-radius: 10px; }\n";
+
+  // Colores y estados del semáforo (Activo con resplandor / Inactivo apagado)
+  htmlcode += ".red-on { background-color: #ff3333; box-shadow: 0 0 25px #ff3333; border: 2px solid #fff; }\n";
+  htmlcode += ".red-off { background-color: #551111; opacity: 0.6; }\n";
+  
+  htmlcode += ".yellow-on { background-color: #ffcc00; box-shadow: 0 0 25px #ffcc00; border: 2px solid #fff; }\n";
+  htmlcode += ".yellow-off { background-color: #554400; opacity: 0.6; }\n";
+  
+  htmlcode += ".green-on { background-color: #33cc33; box-shadow: 0 0 25px #33cc33; border: 2px solid #fff; }\n";
+  htmlcode += ".green-off { background-color: #114411; opacity: 0.6; }\n";
+
+  // Colores dinámicos para las secuencias
+  htmlcode += ".sec-on { background-color: #dc3545; box-shadow: 0 5px 15px rgba(220,53,69,0.4); }\n"; // Rojo para detener
+  htmlcode += ".sec-off { background-color: #007bff; box-shadow: 0 5px 15px rgba(0,123,255,0.4); }\n"; // Azul para iniciar
+
+  htmlcode += "&lt;/style&gt;\n";
+  htmlcode += "&lt;/head&gt;\n&lt;body&gt;\n";
+
+  // --- ENCABEZADO ---
+  htmlcode += "&lt;h1&gt;TRAFFIC LIGHT CONTROL&lt;/h1&gt;\n";
+  htmlcode += "&lt;h2&gt;BMW PLANT SAN LUIS POTOSI - AP MODE&lt;/h2&gt;\n";
+
+  // --- INICIO DEL CONTENEDOR PRINCIPAL ---
+  htmlcode += "&lt;div class=\"contenedor-principal\"&gt;\n";
+
+  // 1. COLUMNA IZQUIERDA: EL SEMÁFORO MANUAL
+  htmlcode += "&lt;div class=\"columna-semaforo\"&gt;\n";
+  
+  if (REDLEDStatus) {
+    htmlcode += "&lt;a class=\"button btn-luz red-on\" href=\"/redledoff\"&gt;RED&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-luz red-off\" href=\"/redledon\"&gt;RED&lt;/a&gt;\n";
+  }
+
+  if (YELLOWStatus) {
+    htmlcode += "&lt;a class=\"button btn-luz yellow-on\" href=\"/yellowledoff\"&gt;YEL&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-luz yellow-off\" href=\"/yellowledon\"&gt;YEL&lt;/a&gt;\n";
+  }
+
+  if (GREENStatus) {
+    htmlcode += "&lt;a class=\"button btn-luz green-on\" href=\"/greenledoff\"&gt;GRN&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-luz green-off\" href=\"/greenledon\"&gt;GRN&lt;/a&gt;\n";
+  }
+  
+  htmlcode += "&lt;/div&gt;\n"; // Fin de la columna del semáforo
+
+
+  // 2. COLUMNA DERECHA: LAS SECUENCIAS
+  htmlcode += "&lt;div class=\"columna-secuencias\"&gt;\n";
+  htmlcode += "&lt;h3&gt;TEST SEQUENCES&lt;/h3&gt;\n";
+
+  // Secuencia MEXICO
+  if (MEXStatus) {
+    htmlcode += "&lt;a class=\"button btn-sec sec-on\" href=\"/mexsequenceoff\"&gt;STOP MEX SEQ&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-sec sec-off\" href=\"/mexsequenceon\"&gt;START MEX SEQ&lt;/a&gt;\n";
+  }
+
+  // Secuencia USA
+  if (USAStatus) {
+    htmlcode += "&lt;a class=\"button btn-sec sec-on\" href=\"/usasequenceoff\"&gt;STOP USA SEQ&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-sec sec-off\" href=\"/usasequenceon\"&gt;START USA SEQ&lt;/a&gt;\n";
+  }
+
+  // Secuencia DE (Alemania)
+  if (DEStatus) {
+    htmlcode += "&lt;a class=\"button btn-sec sec-on\" href=\"/desequenceoff\"&gt;STOP DE SEQ&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-sec sec-off\" href=\"/desequenceon\"&gt;START DE SEQ&lt;/a&gt;\n";
+  }
+
+ // Secuencia AUT (Austria)
+  if (AUTStatus) {
+    htmlcode += "&lt;a class=\"button btn-sec sec-on\" href=\"/autsequenceoff\"&gt;STOP AUT SEQ&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-sec sec-off\" href=\"/autsequenceon\"&gt;START AUT SEQ&lt;/a&gt;\n";
+  }
+
+  // Secuencia BLINK (Intermitente)
+  if (BLINKStatus) {
+    htmlcode += "&lt;a class=\"button btn-sec sec-on\" href=\"/blinksequenceoff\"&gt;STOP BLINK&lt;/a&gt;\n";
+  } else {
+    htmlcode += "&lt;a class=\"button btn-sec sec-off\" href=\"/blinksequenceon\"&gt;START BLINK&lt;/a&gt;\n";
+  }
+
+  htmlcode += "&lt;/div&gt;\n"; // Fin de la columna de secuencias
+
+  // --- FIN DEL CONTENEDOR PRINCIPAL ---
+  htmlcode += "&lt;/div&gt;\n"; 
+  
+  htmlcode += "&lt;/body&gt;\n&lt;/html&gt;\n";
+
+  return htmlcode;
+}
+
+// ======================================================
+// MANEJADORES DE RUTAS (HANDLES)
+// ======================================================
+
+void handle_OnConnect() {
+  REDLEDStatus = LOW; YELLOWStatus = LOW; GREENStatus = LOW;
+  MEXStatus = LOW; USAStatus = LOW; DEStatus = LOW; BLINKStatus = LOW; AUTStatus = LOW;
+  resetSequences();
+  Serial.println("All LED and sequence statuses are OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_redledON() {
+  REDLEDStatus = HIGH;
+  Serial.println("RED LED STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_redledOFF() {
+  REDLEDStatus = LOW;
+  Serial.println("RED LED STATUS: OFF");  
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_yellowledON() {
+  YELLOWStatus = HIGH;
+  Serial.println("YELLOW LED STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_yellowledOFF() {
+  YELLOWStatus = LOW;
+  Serial.println("YELLOW LED STATUS: OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_greenledON() {
+  GREENStatus = HIGH;
+  Serial.println("GREEN LED STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_greenledOFF() {
+  GREENStatus = LOW;
+  Serial.println("GREEN LED STATUS: OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_mexsequenceON() {
+  MEXStatus = HIGH; USAStatus = LOW;  DEStatus=LOW; BLINKStatus = LOW; AUTStatus = LOW;
+  resetSequences(); 
+  Serial.println("MEXICO SEQUENCE STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_mexsequenceOFF() {
+  MEXStatus = LOW;
+  resetSequences();
+  Serial.println("MEXICO SEQUENCE STATUS: OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_usasequenceON() {
+  USAStatus = HIGH; MEXStatus = LOW; DEStatus=LOW; BLINKStatus = LOW; AUTStatus = LOW;
+  resetSequences();
+  Serial.println("USA SEQUENCE STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_usasequenceOFF() {
+  USAStatus = LOW;
+  resetSequences();
+  Serial.println("USA SEQUENCE STATUS: OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_desequenceON() {
+  DEStatus = HIGH; MEXStatus = LOW; USAStatus = LOW; BLINKStatus = LOW; AUTStatus = LOW;
+  resetSequences();
+  Serial.println("DE SEQUENCE STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_desequenceOFF() {
+  DEStatus = LOW;
+  resetSequences();
+  Serial.println("DE SEQUENCE STATUS: OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_autsequenceON() {
+  AUTStatus = HIGH; MEXStatus = LOW; USAStatus = LOW; BLINKStatus = LOW;  DEStatus = LOW;
+  resetSequences();
+  Serial.println("AUT SEQUENCE STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_autsequenceOFF() {
+  AUTStatus = LOW;
+  resetSequences();
+  Serial.println("AUT SEQUENCE STATUS: OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_blinksequenceON() {
+  BLINKStatus = HIGH; DEStatus = LOW; MEXStatus = LOW; USAStatus = LOW; AUTStatus = LOW;
+  resetSequences();
+  Serial.println("BLINK SEQUENCE STATUS: ON");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_blinksequenceOFF() {
+ BLINKStatus = LOW;
+  resetSequences();
+  Serial.println("BLINK SEQUENCE STATUS: OFF");
+  server.send(200, "text/html", getHTML());
+}
+
+void handle_NotFound() {
+  server.send(404, "text/plain", "Not Found");
+}
+</pre></div><p class="" data-en="The viewer contains the supplied code. Amber is GPIO 22 in #define; a comment mentions GPIO 4. Verify against actual wiring." data-es="El visor contiene el código entregado. La asignación amarilla es GPIO 22 en la instrucción #define; un comentario menciona GPIO 4. Verificar contra el cableado real.">El visor contiene el código entregado. La asignación amarilla es GPIO 22 en la instrucción #define; un comentario menciona GPIO 4. Verificar contra el cableado real.</p></section><section class="section wrap" id="software"><div class="section-head"><span class="eyebrow">07 / SOFTWARE</span><h2 class="" data-en="Software (SW) | Interface and functions" data-es="Software (SW) | Interfaz y funciones">Software (SW) | Interfaz y funciones</h2></div><p class="" data-en="The following demonstration is a browser-only simulation: it does not send commands to an ESP32 or control real equipment." data-es="La demostración siguiente es una simulación local del navegador: no envía comandos al ESP32 ni controla equipos reales.">La demostración siguiente es una simulación local del navegador: no envía comandos al ESP32 ni controla equipos reales.</p><div class="demo"><div aria-hidden="true" class="signal"><i data-light="red"></i><i data-light="amber"></i><i data-light="green"></i></div><div><p class="eyebrow">BROWSER SIMULATION</p><strong aria-live="polite" id="status" role="status">ROJO</strong><div class="actions"><button data-state="red" type="button"><span class="" data-en="Red" data-es="Rojo">Rojo</span></button><button data-state="amber" type="button"><span class="" data-en="Amber" data-es="Ámbar">Ámbar</span></button><button data-state="green" type="button"><span class="" data-en="Green" data-es="Verde">Verde</span></button></div><button class="secondary" id="auto" type="button">Iniciar secuencia demo</button></div></div><div class="gallery"><figure class="media wide-media"><div class="media-slot interface-preview"><iframe loading="lazy" sandbox="" src="software/interface-preview.html" title="Vista previa estática de la interfaz original"></iframe></div><figcaption><strong class="" data-en="Firmware interface (preview)" data-es="Interfaz del firmware (vista previa)">Interfaz del firmware (vista previa)</strong><span class="" data-en="Initial view reconstructed from firmware HTML, without a device connection." data-es="Vista inicial reconstruida a partir del HTML del firmware, sin conexión al dispositivo.">Vista inicial reconstruida a partir del HTML del firmware, sin conexión al dispositivo.</span></figcaption></figure></div><div class="cards"><article><h3 class="" data-en="Manual control" data-es="Control manual">Control manual</h3><p class="" data-en="Individual signal state selection." data-es="Selección individual de estados de señalización.">Selección individual de estados de señalización.</p></article><article><h3 class="" data-en="Automatic sequences" data-es="Secuencias automáticas">Secuencias automáticas</h3><p class="" data-en="Five test modes: MEX, USA, DE, AUT and BLINK." data-es="Cinco modos de prueba: MEX, USA, DE, AUT y BLINK.">Cinco modos de prueba: MEX, USA, DE, AUT y BLINK.</p></article><article><h3 class="" data-en="Local operation" data-es="Operación local">Operación local</h3><p class="" data-en="Connect to the ESP32 Wi-Fi network and open 192.168.4.1 in a browser." data-es="Conectar a la red Wi-Fi del ESP32 y abrir 192.168.4.1 desde el navegador.">Conectar a la red Wi-Fi del ESP32 y abrir 192.168.4.1 desde el navegador.</p></article></div></section><section class="section wrap" id="validation"><div class="section-head"><span class="eyebrow">08 / VALIDATION</span><h2 class="" data-en="Validation and applications" data-es="Validación y aplicaciones">Validación y aplicaciones</h2></div><p class="" data-en="Intended applications: ADAS optical benches, controlled signaling and educational prototypes. Not certified for public-road use." data-es="Aplicaciones previstas: bancos de prueba óptica ADAS, señalización controlada y prototipos didácticos. No es un dispositivo certificado para vía pública.">Aplicaciones previstas: bancos de prueba óptica ADAS, señalización controlada y prototipos didácticos. No es un dispositivo certificado para vía pública.</p><div class="table-scroll"><table><thead><tr><th class="" data-en="Test" data-es="Prueba">Prueba</th><th class="" data-en="Required evidence" data-es="Evidencia requerida">Evidencia requerida</th></tr></thead><tbody><tr><td class="" data-en="5 V regulation" data-es="Regulación 5 V">Regulación 5 V</td><td class="" data-en="No-load and loaded voltage" data-es="Tensión sin carga y bajo carga">Tensión sin carga y bajo carga</td></tr><tr><td class="" data-en="24 V output" data-es="Salida 24 V">Salida 24 V</td><td class="" data-en="Tower current and channel voltage" data-es="Corriente de la torreta y tensión por canal">Corriente de la torreta y tensión por canal</td></tr><tr><td class="" data-en="Switching" data-es="Conmutación">Conmutación</td><td class="" data-en="Individual actuation and undesired states" data-es="Activación individual y estados no deseados">Activación individual y estados no deseados</td></tr><tr><td class="" data-en="Communication" data-es="Comunicación">Comunicación</td><td class="" data-en="Latency, range and disconnect behavior" data-es="Latencia, alcance y comportamiento ante desconexión">Latencia, alcance y comportamiento ante desconexión</td></tr><tr><td class="" data-en="Enclosure" data-es="Carcasa">Carcasa</td><td class="" data-en="Fit, access, temperature and fastening" data-es="Ajuste, acceso, temperatura y sujeción">Ajuste, acceso, temperatura y sujeción</td></tr></tbody></table></div><div class="gallery"><figure class="media"><div class="media-slot"><img alt="PCB física" loading="lazy" src="assets/tests/pcb-assembled.png"/></div><figcaption><strong class="" data-en="Physical PCB" data-es="PCB física">PCB física</strong><span class="" data-en="Photo of actual assembly." data-es="Fotografía del ensamble real.">Fotografía del ensamble real.</span></figcaption></figure></div><p class="muted"><span class="" data-en="Assembled prototype documented. Electrical and communications measurements for this revision have not yet been supplied." data-es="Prototipo ensamblado documentado. Los resultados eléctricos y de comunicación de esta revisión aún no se han suministrado.">Prototipo ensamblado documentado. Los resultados eléctricos y de comunicación de esta revisión aún no se han suministrado.</span></p></section><section class="section wrap" id="manufacturing"><div class="section-head"><span class="eyebrow">09 / MANUFACTURING</span><h2><span data-en="Manufacturing | Production files" data-es="Manufactura | Archivos de producción">Manufactura | Archivos de producción</span></h2></div><p><span data-en="Original manufacturing package included: six Gerber files and two NC Drill files, also available individually. Confirmed 110 × 60 mm outline, 123 PTH and 1 NPTH drill hits. PDF and CAM sessions included. Editable project, BOM and reports remain to be attached." data-es="Paquete original de fabricación integrado: seis capas/archivos Gerber y dos NC Drill, con sus archivos individuales. Contorno confirmado de 110 × 60 mm, 123 perforaciones PTH y 1 NPTH. PDF y sesiones CAM incluidos. Proyecto editable, BOM y reportes por anexar.">Paquete original de fabricación integrado: seis capas/archivos Gerber y dos NC Drill, con sus archivos individuales. Contorno confirmado de 110 × 60 mm, 123 perforaciones PTH y 1 NPTH. PDF y sesiones CAM incluidos. Proyecto editable, BOM y reportes por anexar.</span></p><p class="muted"><span data-en="Revision note: the original PDF retains 12V labels while the intended design uses 24 V. J1 is JST-VH and J2–J4 JST-XH per PDF. Verify the assembly and electrical margins before manufacturing. CAM sessions contain local project paths." data-es="Nota de revisión: el PDF original conserva etiquetas 12V, mientras que el diseño previsto se alimenta a 24 V. J1 es JST-VH y J2–J4 JST-XH según el PDF. Verificar el montaje y los márgenes eléctricos antes de fabricar. Los CAM contienen rutas locales del proyecto.">Nota de revisión: el PDF original conserva etiquetas 12V, mientras que el diseño previsto se alimenta a 24 V. J1 es JST-VH y J2–J4 JST-XH según el PDF. Verificar el montaje y los márgenes eléctricos antes de fabricar. Los CAM contienen rutas locales del proyecto.</span></p><div class="cards"><article><h3>Gerber / NC Drill</h3><p><span data-en="Top/bottom copper, masks, silkscreen, outline and PTH/NPTH drilling." data-es="Cobre superior e inferior, máscaras, serigrafía, contorno y taladros PTH/NPTH.">Cobre superior e inferior, máscaras, serigrafía, contorno y taladros PTH/NPTH.</span></p></article><article><h3>Altium Designer</h3><p><span data-en="Editable project, schematics and output configuration." data-es="Proyecto editable, esquemáticos y configuración de salidas.">Proyecto editable, esquemáticos y configuración de salidas.</span></p></article><article><h3>BOM / DRC</h3><p><span data-en="Component traceability and design verification; CPL where applicable." data-es="Trazabilidad de componentes y verificación de diseño; CPL si aplica.">Trazabilidad de componentes y verificación de diseño; CPL si aplica.</span></p></article></div><div class="table-scroll"><table><thead><tr><th><span data-en="File" data-es="Archivo">Archivo</span></th><th><span data-en="Purpose" data-es="Función">Función</span></th><th><span data-en="Availability" data-es="Disponibilidad">Disponibilidad</span></th></tr></thead><tbody><tr><td><strong>Gerbers ZIP</strong><br/><code>hardware/gerbers/GERBERS_SEMAFORO_SAN_LUIS.zip</code></td><td><span data-en="Original package" data-es="Paquete original">Paquete original</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/GERBERS_SEMAFORO_SAN_LUIS.zip">Descargar</a></td></tr><tr><td><strong>NC Drill PTH</strong><br/><code>hardware/gerbers/PCB1-Plated.TXT</code></td><td><span data-en="Plated holes" data-es="Taladros metalizados">Taladros metalizados</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1-Plated.TXT">Descargar</a></td></tr><tr><td><strong>NC Drill NPTH</strong><br/><code>hardware/gerbers/PCB1-NonPlated.TXT</code></td><td><span data-en="Non-plated holes" data-es="Taladros no metalizados">Taladros no metalizados</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1-NonPlated.TXT">Descargar</a></td></tr><tr><td><strong>PCB1.GTL</strong></td><td><span data-en="Top copper" data-es="Cobre superior">Cobre superior</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1.GTL">Descargar</a></td></tr><tr><td><strong>PCB1.GBL</strong></td><td><span data-en="Bottom copper" data-es="Cobre inferior">Cobre inferior</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1.GBL">Descargar</a></td></tr><tr><td><strong>PCB1.GTS</strong></td><td><span data-en="Top solder mask" data-es="Máscara superior">Máscara superior</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1.GTS">Descargar</a></td></tr><tr><td><strong>PCB1.GBS</strong></td><td><span data-en="Bottom solder mask" data-es="Máscara inferior">Máscara inferior</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1.GBS">Descargar</a></td></tr><tr><td><strong>PCB1.GTO</strong></td><td><span data-en="Top silkscreen" data-es="Serigrafía superior">Serigrafía superior</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1.GTO">Descargar</a></td></tr><tr><td><strong>PCB1.GKO</strong></td><td><span data-en="Closed board outline" data-es="Contorno cerrado">Contorno cerrado</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/gerbers/PCB1.GKO">Descargar</a></td></tr><tr><td><strong>Altium PCB</strong><br/><code>hardware/altium/PCB1.PcbDoc</code></td><td><span data-en="Editable board" data-es="Diseño editable">Diseño editable</span></td><td><span class="mfg-status" data-en="Not attached / unverified" data-es="Por anexar / sin verificar" data-mfg="hardware/altium/PCB1.PcbDoc">Por anexar / sin verificar</span></td></tr><tr><td><strong>Schematic PDF</strong><br/><code>hardware/schematic.pdf</code></td><td><span data-en="Exported schematic" data-es="Esquemático exportado">Esquemático exportado</span></td><td><a data-en="Download PDF" data-es="Descargar PDF" download="" href="hardware/schematic.pdf">Descargar PDF</a></td></tr><tr><td><strong>BOM CSV</strong><br/><code>hardware/bom/bom.csv</code></td><td><span data-en="Bill of materials" data-es="Lista de materiales">Lista de materiales</span></td><td><span class="mfg-status" data-en="Not attached / unverified" data-es="Por anexar / sin verificar" data-mfg="hardware/bom/bom.csv">Por anexar / sin verificar</span></td></tr><tr><td><strong>BOM XLSX</strong><br/><code>hardware/bom/bom.xlsx</code></td><td><span data-en="Bill of materials (alternative)" data-es="Lista de materiales (alternativa)">Lista de materiales (alternativa)</span></td><td><span class="mfg-status" data-en="Not attached / unverified" data-es="Por anexar / sin verificar" data-mfg="hardware/bom/bom.xlsx">Por anexar / sin verificar</span></td></tr><tr><td><strong>DRC</strong><br/><code>hardware/reports/drc.pdf</code></td><td><span data-en="Design rule check" data-es="Verificación de reglas">Verificación de reglas</span></td><td><span class="mfg-status" data-en="Not attached / unverified" data-es="Por anexar / sin verificar" data-mfg="hardware/reports/drc.pdf">Por anexar / sin verificar</span></td></tr><tr><td><strong>Assembly</strong><br/><code>hardware/assembly/assembly.pdf</code></td><td><span data-en="Assembly drawing (if available)" data-es="Plano de montaje (si existe)">Plano de montaje (si existe)</span></td><td><span class="mfg-status" data-en="Not attached / unverified" data-es="Por anexar / sin verificar" data-mfg="hardware/assembly/assembly.pdf">Por anexar / sin verificar</span></td></tr><tr><td><strong>CPL</strong><br/><code>hardware/assembly/pick-and-place.csv</code></td><td><span data-en="Placement (if required)" data-es="Posiciones (si se requiere)">Posiciones (si se requiere)</span></td><td><span class="mfg-status" data-en="Not attached / unverified" data-es="Por anexar / sin verificar" data-mfg="hardware/assembly/pick-and-place.csv">Por anexar / sin verificar</span></td></tr><tr><td><strong>Fabrication notes</strong><br/><code>hardware/reports/fabrication-notes.pdf</code></td><td><span data-en="Fabrication specifications" data-es="Especificaciones del fabricante">Especificaciones del fabricante</span></td><td><span class="mfg-status" data-en="Not attached / unverified" data-es="Por anexar / sin verificar" data-mfg="hardware/reports/fabrication-notes.pdf">Por anexar / sin verificar</span></td></tr><tr><td><strong>CAMtastic1.Cam</strong></td><td><span data-en="Gerber layer session" data-es="Sesión de capas Gerber">Sesión de capas Gerber</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/altium/cam/CAMtastic1.Cam">Descargar</a></td></tr><tr><td><strong>CAMtastic2.Cam</strong></td><td><span data-en="PTH / NPTH drill session" data-es="Sesión de taladros PTH / NPTH">Sesión de taladros PTH / NPTH</span></td><td><a data-en="Download" data-es="Descargar" download="" href="hardware/altium/cam/CAMtastic2.Cam">Descargar</a></td></tr></tbody></table></div><p class="muted"><span data-en="Included files can be downloaded directly. Remaining documents become available when added to their paths. File availability does not establish electrical validation of the 24 V revision." data-es="Los archivos incluidos se descargan directamente. Los documentos restantes se habilitan cuando se agreguen a sus rutas. La disponibilidad no implica validación eléctrica de la revisión 24 V.">Los archivos incluidos se descargan directamente. Los documentos restantes se habilitan cuando se agreguen a sus rutas. La disponibilidad no implica validación eléctrica de la revisión 24 V.</span></p><div class="actions"><a class="cta" data-en="Download Gerbers + NC Drill (ZIP)" data-es="Descargar Gerbers + NC Drill (ZIP)" download="" href="hardware/gerbers/GERBERS_SEMAFORO_SAN_LUIS.zip">Descargar Gerbers + NC Drill (ZIP)</a><a class="secondary" href="hardware/manufacturing.md"><span data-en="Complete inventory and review" data-es="Inventario completo y revisión">Inventario completo y revisión</span></a><a class="secondary" href="GUIA_PUBLICACION.md"><span data-en="Integration guide" data-es="Guía de integración">Guía de integración</span></a></div></section></main><footer class="wrap"><span>SMART MOBILE TRAFFIC LIGHT / ENGINEERING PORTFOLIO</span><span class="" data-en="24 V academic revision · design documentation" data-es="Revisión académica 24 V · documentación de diseño">Revisión académica 24 V · documentación de diseño</span><a data-en="Integration guide" data-es="Guía de integración" href="GUIA_PUBLICACION.md">Guía de integración</a></footer></body></html>
